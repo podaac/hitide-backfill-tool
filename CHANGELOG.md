@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 
-## [0.15.1]
+## [0.15.2]
 
 ### Added
 ### Changed
@@ -25,11 +25,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 
+## [0.15.1]
+
+### Added
+- `find-swot-global-bounds` accepts `-sd/--start-date` and `-ed/--end-date` (or `start_date`/`end_date` in the backfill config) to limit the CMR search range; the monthly chunks are trimmed to that range
+### Changed
+### Deprecated
+### Removed
+### Fixed
+
+
 ## [0.15.0]
 
 ### Added
 - [issue/79] (https://github.com/podaac/tva-meta/issues/79): Added `find-swot-global-bounds` CLI and `find_problematic_geometries.py` script to identify SWOT granules with global bounding boxes and no g-polygons (see FIND_SWOT_GLOBAL_BOUNDS.md)
-- `find-swot-global-bounds` accepts `-sd/--start-date` and `-ed/--end-date` (or `start_date`/`end_date` in the backfill config) to limit the CMR search range; the monthly chunks are trimmed to that range
 ### Changed
 - Updated cumulus to v22.4.3
 - Updated metadata aggregator to 8.12.0
