@@ -14,14 +14,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 ### Fixed
 
+
+## [0.15.2]
+
+### Added
+### Changed
+- Update forge 0.15.1
+### Deprecated
+### Removed
+### Fixed
+
+
 ## [0.15.1]
 
 ### Added
 - `find-swot-global-bounds` accepts `-sd/--start-date` and `-ed/--end-date` (or `start_date`/`end_date` in the backfill config) to limit the CMR search range; the monthly chunks are trimmed to that range
 ### Changed
-- Update forge 0.15.0
-- Update forge-py 0.9.0
-- Update tig 0.17.0
 ### Deprecated
 ### Removed
 ### Fixed
@@ -35,6 +43,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated cumulus to v22.4.3
 - Updated metadata aggregator to 8.12.0
 - Updated forge/tig/dmrpp workflow for 409 conflicts
+- Update forge 0.15.0
+- Update forge-py 0.9.0
+- Update tig 0.17.0
 ### Deprecated
 ### Removed
 ### Fixed
