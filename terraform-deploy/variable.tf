@@ -22,12 +22,7 @@ variable "profile" {
 
 variable "cma_version" {
   type    = string
-  default = "v2.0.4"
-}
-
-variable "metadata_aggregator_version" {
-  type    = string
-  default = "8.0.0"
+  default = "v2.0.6"
 }
 
 variable "cmr_url" {
