@@ -10,8 +10,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 ### Changed
+- Update forge to 0.15.2
+- Update tig to 0.17.1
+- Update forge-py to 0.10.0
+- Update CMA layer to 2.0.6
+- Update poetry.lock dependencies
 ### Deprecated
 ### Removed
+- Removed unused `metadata_aggregator_version` terraform variable
 ### Fixed
 
 
