@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 ### Changed
+- SIT pins: tig 0.18.0a4, forge 0.16.0-alpha.6, forge-py 0.11.0a1, hitide-backfill-lambdas 0.8.0a1, postworkflow-normalizer 0.9.0a1
 ### Deprecated
 ### Removed
 ### Fixed
