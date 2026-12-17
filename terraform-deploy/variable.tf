@@ -25,11 +25,6 @@ variable "cma_version" {
   default = "v2.0.6"
 }
 
-variable "metadata_aggregator_version" {
-  type    = string
-  default = "8.0.0"
-}
-
 variable "cmr_url" {
   type    = string
   default = "https://cmr.uat.earthdata.nasa.gov/"
